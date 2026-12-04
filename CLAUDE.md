@@ -3,6 +3,9 @@
 GitHub Pages のサイト。ビューアは `tobal1-model-viewer/`・`vf2-model-viewer/`・`fv-model-viewer/`・`we2001-model-viewer/`・`we2012-model-viewer/`・`jwe2010-model-viewer/`（作りはじめ。PS2）。
 そちらの作業メモ `tobal1-model-viewer/CLAUDE.md` を先に読むこと（進め方の決まりもそこにある）。
 
+WebアプリやMacアプリを作るときは、必ず uiux-award-principles スキル（`.claude/skills/uiux-award-principles/SKILL.md`）を読み込んで適用すること。
+ただし、下の「ビューア作りで守ること」でユーザーが指定した決まり（操作・背景など）はそちらを優先する。
+
 ## ビューア作りで守ること（tobal1 ビューアで学んだこと。新しいビューアを作るときも必ず守る）
 
 ユーザーはゲームのモデルビューアを今後も作りたがる。tobal1 では遠回りが多かったので、同じ失敗をしない。
