@@ -16,7 +16,7 @@
 - **音と音楽**（8） — 音声ガッちゃんこ／Suno スタイル帳／FLIP ACID／ELECTRO ALBUM QUIZ／Album Art Downloader／テクノシーケンサー／AMEN GEN／SAM
 - **ゲーム**（13） — SQUARE SLIDE／SOBA TOWER／非公式ブックオフスタンプラリー／SUBTERRA／HYPER BARRAGE／高級集合住宅詩生成落下塊頭脳遊戯／LUCKY SEVEN／STAR RAIDER／弾避け練習／DEPTH 100／URL BATTLER／SUCCULENT／Kings Knight
 - **モデルビューア**（8） — バーチャファイター2／JWE2010／ウイニングイレブン2001・2012／ファイティングバイパーズ／トバルNo.1／ReBoot／トバル2
-- **道具**（17） — 文字APNGメーカー／TALKING HUMAN／顔ワイヤーフレーム／ENDLESS HUMAN／ENDLESS TRAIN／ENDLESS DRIVE／買取利益率くらべ／ENDLESS WALK／ENDLESS FLIGHT／ENDLESS DUNGEON／ベガ観戦のお供／HORIPAD HID BENCH／フォルダスライドショー／単価くらべ／予定作成ツール／格ゲー大会ビューア／COSTUME FUSION
+- **道具**（18） — のせる／文字APNGメーカー／TALKING HUMAN／顔ワイヤーフレーム／ENDLESS HUMAN／ENDLESS TRAIN／ENDLESS DRIVE／買取利益率くらべ／ENDLESS WALK／ENDLESS FLIGHT／ENDLESS DUNGEON／ベガ観戦のお供／HORIPAD HID BENCH／フォルダスライドショー／単価くらべ／予定作成ツール／格ゲー大会ビューア／COSTUME FUSION
 
 ## 手入れするとき
 
@@ -29,6 +29,7 @@
 
 ## 更新履歴（Changelog）
 
+- **v1.76.0** (2026-12-11) — 🧰 **のせる** を追加（道具）。写真に文字・スタンプ・画像・モザイクを載せるアプリ。全48件に。
 - **v1.75.0** (2026-11-18) — 🎚 **Suno スタイル帳** v3.37.0: 止まらない低い 16 分シーケンスの疾走レイヴ（Vollgas）を追加。全377件に。
 - **v1.74.0** (2026-11-18) — 🎚 **Suno スタイル帳** v3.36.0: 明るいレイヴ・ハードコア（Open Sky）を追加。全376件に。
 - **v1.73.1** (2026-11-17) — 🎚 **Suno スタイル帳** v3.35.1: 「TB-303 の出し方」に 2 台の 303 の例（No Contest）を追記。
