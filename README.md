@@ -14,9 +14,9 @@
 `index.html` の1枚のみ。外部ライブラリもビルドも無い。
 
 - **音と音楽**（8） — 音声ガッちゃんこ／Suno スタイル帳／FLIP ACID／ELECTRO ALBUM QUIZ／Album Art Downloader／テクノシーケンサー／AMEN GEN／SAM
-- **ゲーム**（14） — 鉄球ビル解体／SQUARE SLIDE／SOBA TOWER／非公式ブックオフスタンプラリー／SUBTERRA／HYPER BARRAGE／高級集合住宅詩生成落下塊頭脳遊戯／LUCKY SEVEN／STAR RAIDER／弾避け練習／DEPTH 100／URL BATTLER／SUCCULENT／Kings Knight
+- **ゲーム**（15） — ベガルタ背番号クイズ／鉄球ビル解体／SQUARE SLIDE／SOBA TOWER／非公式ブックオフスタンプラリー／SUBTERRA／HYPER BARRAGE／高級集合住宅詩生成落下塊頭脳遊戯／LUCKY SEVEN／STAR RAIDER／弾避け練習／DEPTH 100／URL BATTLER／SUCCULENT／Kings Knight
 - **モデルビューア**（8） — バーチャファイター2／JWE2010／ウイニングイレブン2001・2012／ファイティングバイパーズ／トバルNo.1／ReBoot／トバル2
-- **道具**（18） — のせる／文字APNGメーカー／TALKING HUMAN／顔ワイヤーフレーム／ENDLESS HUMAN／ENDLESS TRAIN／ENDLESS DRIVE／買取利益率くらべ／ENDLESS WALK／ENDLESS FLIGHT／ENDLESS DUNGEON／ベガ観戦のお供／HORIPAD HID BENCH／フォルダスライドショー／単価くらべ／予定作成ツール／格ゲー大会ビューア／COSTUME FUSION
+- **道具**（19） — Xhistory／のせる／文字APNGメーカー／TALKING HUMAN／顔ワイヤーフレーム／ENDLESS HUMAN／ENDLESS TRAIN／ENDLESS DRIVE／買取利益率くらべ／ENDLESS WALK／ENDLESS FLIGHT／ENDLESS DUNGEON／ベガ観戦のお供／HORIPAD HID BENCH／フォルダスライドショー／単価くらべ／予定作成ツール／格ゲー大会ビューア／COSTUME FUSION
 
 ## 手入れするとき
 
@@ -29,6 +29,7 @@
 
 ## 更新履歴（Changelog）
 
+- **v1.78.0** (2026-12-23) — 🕰 **Xhistory** を追加（道具）。Xの過去のポストを、アーカイブから期間やキーワードで読むアプリ。全51件に。
 - **v1.77.0** (2026-12-11) — 🎮 **鉄球ビル解体** を追加（ゲーム）。鉄球を1発投げてビルを解体する物理ゲーム。全49件に。
 - **v1.76.1** (2026-12-11) — 🧰 **のせる** の説明を新しい機能（背景の差し替え、画像の貼り付け、重なり順など）に合わせて書き直し。
 - **v1.76.0** (2026-12-11) — 🧰 **のせる** を追加（道具）。写真に文字・スタンプ・画像・モザイクを載せるアプリ。全48件に。
