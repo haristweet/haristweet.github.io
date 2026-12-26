@@ -95,7 +95,7 @@ pre{max-height:160px;overflow:auto;background:var(--field);border-radius:var(--s
     <div id="tools" hidden>
       <div class="group" id="clip" hidden>
         <div class="row"><label for="start">はじまり</label><input type="range" id="start" min="0" step="0.1" value="0"><output id="startOut" for="start"></output></div>
-        <div class="row"><label for="len">長さ</label><select id="len"><option value="1">1秒</option><option value="2">2秒</option><option value="3" selected>3秒</option><option value="4">4秒</option><option value="5">5秒</option></select></div>
+        <div class="row"><label for="len">長さ</label><input type="range" id="len" min="0.2" max="5" step="0.1" value="3"><output id="lenOut" for="len"></output></div>
       </div>
       <div class="row"><label for="zoom">大きさ</label><input type="range" id="zoom" min="0" max="100" step="0.5"></div>
       <div class="row" id="fpsRow"><label for="fps">動き</label><select id="fps"><option value="10">標準（毎秒10コマ）</option><option value="15">なめらか（毎秒15コマ）</option></select></div>
@@ -219,7 +219,12 @@ async function grabFrames(c, start, len, fps, peek, live){
   }
   return {frames, total: n * Math.round(1000 / fps), cut:false};
 }
-function showStart(){ $("startOut").textContent = (+$("start").value).toFixed(1) + "秒"; }
+/* 長さは、動画の残りより長くは出さない */
+function showStart(){
+  const start = +$("start").value;
+  $("startOut").textContent = start.toFixed(1) + "秒";
+  $("lenOut").textContent = Math.min(+$("len").value, clip ? clip.dur - start : 5).toFixed(1) + "秒";
+}
 function recut(peek){
   const no = ++cutNo, c = clip;
   cutting = true; ready();
@@ -686,6 +691,7 @@ $("zoom").oninput = e => zoom(+e.target.value);
 $("fps").onchange = () => clip ? recut() : changed();
 $("start").oninput = () => { showStart(); recut(true); };
 $("start").onchange = () => recut();
+$("len").oninput = showStart;
 $("len").onchange = () => recut();
 $("txt").oninput = () => { $("txtMore").hidden = !$("txt").value.trim(); changed(); };
 for (const id of ["tsize","tpos","tcol"]) $(id).oninput = changed; $("pkt").onchange = () => art && changed();
